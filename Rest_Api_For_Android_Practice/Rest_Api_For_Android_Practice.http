@@ -1,0 +1,6 @@
+@Rest_Api_For_Android_Practice_HostAddress = http://localhost:5087
+
+GET {{Rest_Api_For_Android_Practice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
